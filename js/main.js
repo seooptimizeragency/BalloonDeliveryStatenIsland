@@ -47,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* Inquiry forms: validate in the browser, then submit in-page via a hidden iframe
      (no navigation to FormSubmit; the classic endpoint is used because the AJAX route proved unreliable for this form). Delivery: FormSubmit forwards each valid
-     inquiry to partyballoonsdelivery@gmail.com; success is shown only after
+     inquiry to seooptimizeragency@gmail.com; success is shown only after
      FormSubmit confirms, errors show an inline message. First-submission
      activation email applies on their side. */
   (function () {
